@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Humaira Mumtahin Mahi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <button id="theme-toggle" class="theme-btn">Light Mode</button>
+            
+            <h1>HUMAIRA MUMTAHIN <span>MAHI</span></h1>
+            
+            <p class="subtitle"> Software Engineering Student | Data Science & Web Developer Enthusiast</p>
+            
+            <div class="social-links">
+                <a href="mailto:humairamumtahinmahi@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/humaira-mumtahin-mahi-715a44304" target="_blank">LinkedIn</a>
+                <a href="https://github.com/HumairaMahi-03" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <img src="WhatsApp Image 2025-02-28 at 00.29.31.jpeg" alt="Humaira Mahi" class="profile-img" id="profile-img">
+                </div>
+                <div>
+                    <h2 class="section-title">About Me</h2>
+                    <p class="about-text">
+                        Software Engineering student at SUST with a strong foundation in programming (C,C++,Java,Python) and hands-on experience in Data Science ,data visualization, web Design and game development. Skilled in problem-solving with 500+ coding challenges solved. Passionate about building practical solutions and eager to contribute to real-world software projects.
+                    </p>
+                    
+                    <div class="education-box">
+                        <h3>🎓 Education</h3>
+                        <p><strong>B.Sc. in Software Engineering</strong><br>Shahjalal University of Science and Technology (SUST), Sylhet</p>
+                        <p style="margin-top: 10px;"><strong>Higher Secondary</strong><br>Patiya Government College, Patiya</p>
+                    </div>
+
+                    <div class="skills-box">
+                        <h3>💻 Technical Skills</h3>
+                        <ul class="skills-list">
+                            <li>C / C++</li>
+                            <li>Java</li>
+                            <li>Python (Pandas,Numpy, Scikit-Learn)</li>
+                            <li>Data Visualization (Seaborn, Matplotlib)</li>
+                            <li>SQL</li>
+                            <li>HTML/CSS/JS</li>
+                            <li>Git/GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Software Projects</h2>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+                <button class="filter-btn" onclick="filterProjects('datascience')">Data Science</button>
+                <button class="filter-btn" onclick="filterProjects('webdev')">Web Dev</button>
+                <button class="filter-btn" onclick="filterProjects('gamedev')">Game Dev</button>
+                <button class="filter-btn" onclick="filterProjects('pythontools')">Python Tools</button>
+            </div>
+
+            <div class="grid" id="project-grid">
+                
+                <div class="card datascience">
+                    <img src="DataScienceimage.png" class="card-img" alt="Data Science & Machine Learning" id="data-science-img">
+                    <div class="card-content">
+                        <span class="card-tag">Data Science & Machine Learning</span>
+                        <h3 class="card-title">Feature Engineering And Framing model</h3>
+                        <p class="card-desc">Built robust preprocessing pipelines using <strong>Scikit-Learn</strong>. Implemented advanced techniques for 
+                            <strong>Missing Value Imputation</strong> (KNN & Iterative), <strong>Feature Scaling</strong>, 
+                            <strong>Outlier Detection</strong>, and <strong>Mathematical Transformations</strong>.</p>
+                        <a href="https://github.com/HumairaMahi-03/Machine-Learning-" target="_blank" class="card-link">View Algorithms</a>
+                    </div>
+                </div>
+
+                <div class="card datascience">
+                    <img src="DataVisualization.png" class="card-img" alt="Data Visualization" id="data-visualization-img">
+                    <div class="card-content">
+                        <span class="card-tag">Data Visualization</span>
+                        <h3 class="card-title">EDA & Visual Analytics</h3>
+                        <p class="card-desc">Exploratory Data Analysis (EDA) on complex datasets. Utilized Seaborn heatmaps, pair plots, and Matplotlib to uncover hidden data patterns.</p>
+                        <a href="https://github.com/HumairaMahi-03/Data-visualization.git" target="_blank" class="card-link">View Plots</a>
+                    </div>
+                </div>
+
+                <div class="card gamedev">
+                    <img src="images (1).jpeg" class="card-img" alt="Snake Game" id="snake-game-img">
+                    <div class="card-content">
+                        <span class="card-tag">C with SDL</span>
+                        <h3 class="card-title">Snake Game</h3>
+                        <p class="card-desc">Developed a classic Snake Game implementing smooth controls, collision detection, poisonous food, and score tracking.</p>
+                        <a href="https://github.com/HumairaMahi-03/SnakeGame.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="card gamedev">
+                    <img src="MemoryGame.png" class="card-img" alt="Memory Game" id="memory-game-img">
+                    <div class="card-content">
+                        <span class="card-tag">Java OOP</span>
+                        <h3 class="card-title">Memory Card Game</h3>
+                        <p class="card-desc">Two-player game to find matching pairs within a time limit. Focus on Object-Oriented principles.</p>
+                        <a href="https://github.com/HumairaMahi-03/Memory_Card_Game.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="card pythontools">
+                    <img src="Calculator.png" class="card-img" alt="Python Tools" id="calculator-img">
+                    <div class="card-content">
+                        <span class="card-tag">Python Scripts</span>
+                        <h3 class="card-title">Calculator & To-Do App</h3>
+                        <p class="card-desc">Utility applications for arithmetic operations and task management to demonstrate Python logic.</p>
+                        <a href="https://github.com/HumairaMahi-03/LEARN_PYTHON.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="card webdev">
+                    <img src="KriShop.png" class="card-img" alt="E-Commerce-KriShop" id="krishop-img">
+                    <div class="card-content">
+                        <span class="card-tag">Frontend / UI</span>
+                        <h3 class="card-title">Krishop</h3>
+                        <p class="card-desc">Online platforms for farmers (Krishop) and a responsive ordering interface.</p>
+                        <a href="https://github.com/HumairaMahi-03/Project_KriShop.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="card webdev">
+                    <img src="RockPaperSc.png" class="card-img" alt="Web Game" id="rock-paper-scissors-img">
+                    <div class="card-content">
+                        <span class="card-tag">HTML / CSS / JS</span>
+                        <h3 class="card-title">Rock Paper Scissors</h3>
+                        <p class="card-desc">Interactive web-based game with UI logic to determine winners.</p>
+                        <a href="https://github.com/HumairaMahi-03/Project_WEB_DEV.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+                <div class="card gamedev pythontools">
+                    <img src="TicTacToe.png" class="card-img" alt="Tic Tac Toe" id="tic-tac-toe-img">
+                    <div class="card-content">
+                        <span class="card-tag">Python CLI</span>
+                        <h3 class="card-title">Tic-Tac-Toe Game</h3>
+                        <p class="card-desc">Command-line interface game for two players with win condition logic.</p>
+                        <a href="https://github.com/HumairaMahi-03/Project_Python.git" target="_blank" class="card-link">View Code</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3>Humaira Mumtahin Mahi</h3>
+            <p style="color: #888; margin-top: 10px;">&copy; 2025 All rights reserved.</p>
+            <div class="social-links">
+                <a href="mailto:humairamumtahinmahi@gmail.com">Contact Me</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
