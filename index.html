@@ -14,7 +14,7 @@
             
             <h1>HUMAIRA MUMTAHIN <span>MAHI</span></h1>
             
-            <div class="subtitle"> Software Engineering Student | Data Science & Web Developer Enthusiast</div>
+            <div class="subtitle"> Software Engineering Student | Data Science & ML Enthusiast</div>
             
             <div class="social-links">
                 <a href="mailto:humairamumtahinmahi@gmail.com">Email</a>
@@ -33,7 +33,7 @@
                 <div>
                     <h2 class="section-title">About Me</h2>
                     <p class="about-text">
-                        Software Engineering student at SUST with a strong foundation in programming (C,C++,Java,Python) and hands-on experience in Data Science ,data visualization, web Design and game development. Skilled in problem-solving with 500+ coding challenges solved. Passionate about building practical solutions and eager to contribute to real-world software projects.
+                        Software Engineering student at SUST with a strong foundation in programming (C,C++,Java,Python) and hands-on experience in Data Science ,data visualization, Machine Learning Model, web Design and Game development. Skilled in problem-solving with 500+ coding challenges solved. Passionate about building practical solutions and eager to contribute to real-world software projects.
                     </p>
                     
                     <div class="education-box">
@@ -47,11 +47,14 @@
                         <ul class="skills-list">
                             <li>C / C++</li>
                             <li>Java</li>
-                            <li>Python (Pandas,Numpy, Scikit-Learn)</li>
-                            <li>Data Visualization (Seaborn, Matplotlib)</li>
+                            <li>Python (Pandas, NumPy, Scikit-Learn)</li>
+                            <li>Machine Learning</li>
+                            <li>Data Preprocessing & Feature Engineering</li>
+                            <li>Model Evaluation & Hyperparameter Tuning</li>
+                            <li>Data Visualization (Matplotlib, Seaborn)</li>
                             <li>SQL</li>
-                            <li>HTML/CSS/JS</li>
-                            <li>Git/GitHub</li>
+                            <li>HTML / CSS / JavaScript</li>
+                            <li>Git / GitHub</li>
                         </ul>
                     </div>
                 </div>
@@ -65,13 +68,88 @@
             
             <div class="filter-container">
                 <button class="filter-btn active" onclick="filterProjects('all')">All</button>
-                <button class="filter-btn" onclick="filterProjects('datascience')">Data Science</button>
+                <button class="filter-btn" onclick="filterProjects('datascience')">Data Science & ML</button>
                 <button class="filter-btn" onclick="filterProjects('webdev')">Web Dev</button>
                 <button class="filter-btn" onclick="filterProjects('gamedev')">Game Dev</button>
-                <button class="filter-btn" onclick="filterProjects('pythontools')">Python Tools</button>
+                
             </div>
 
             <div class="grid" id="project-grid">
+
+                <!-- Movie Recommendation System -->
+
+                    <div class="card datascience">
+                        <img src="Movie recommendation.png"
+                            class="card-img"
+                            alt="Movie Recommendation System"
+                            id="movie-recommendation-img">
+
+                    
+                    <div class="card-content">
+                        <span class="card-tag">Data Science & Machine Learning</span>
+
+                        <h3 class="card-title">Movie Recommendation System</h3>
+
+                        <p class="card-desc">
+                            Built and deployed a movie recommendation system using
+                            <strong>Python, Pandas, NumPy, and Scikit-Learn</strong>.
+                            Implemented data preprocessing, feature engineering, and
+                            similarity-based recommendations to suggest movies based on
+                            movie characteristics.
+                        </p>
+
+                        <div class="card-links">
+                            <a href="https://movie-recommendation-system-6xkck4mgywmzmsk3kbaa9t.streamlit.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-link">
+                                Live Demo
+                            </a>
+
+                            <a href="https://github.com/HumairaMahi-03/Movie-Recommendation-System.git"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="card-link">
+                                View Code
+                            </a>
+                        </div>
+                    </div>
+                    
+
+                    </div>
+
+                    <!-- Data Science Projects -->
+
+                    <div class="card datascience">
+                        <img src="DataScience project.png"
+                            class="card-img"
+                            alt="Data Science Projects"
+                            id="data-science-projects-img">
+
+                    
+                    <div class="card-content">
+                        <span class="card-tag">Data Science</span>
+
+                        <h3 class="card-title">Data Science Projects</h3>
+
+                        <p class="card-desc">
+                            Collection of data science projects covering
+                            <strong>data preprocessing, exploratory data analysis,
+                            feature engineering, visualization, and machine learning</strong>.
+                            Implemented using Python and popular data science libraries.
+                        </p>
+
+                        <a href="https://github.com/HumairaMahi-03/Data-Science-Projects.git"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="card-link">
+                            View Code
+                        </a>
+                    </div>
+                
+
+                    </div>
+
                 
                 <div class="card datascience">
                     <img src="DataScienceimage.png" class="card-img" alt="Data Science & Machine Learning" id="data-science-img">
@@ -95,6 +173,45 @@
                     </div>
                 </div>
 
+                <div class="card webdev">
+                    <img src="KriShop.png"
+                         class="card-img"
+                         alt="KriShop E-Commerce Web Application"
+                         id="krishop-img">
+                
+                
+                <div class="card-content">
+                    <span class="card-tag">Full-Stack Web Application</span>
+                
+                    <h3 class="card-title">KriShop</h3>
+                
+                    <p class="card-desc">
+                        Developed a complete web application for farmers and customers,
+                        including product browsing, ordering functionality, and a
+                        responsive user interface. Implemented the application's
+                        frontend, backend, and database integration.
+                    </p>
+                
+                    <div class="card-links">
+                        <a href="https://krishop-8sg3rkx2f-humaira-mumtahin-mahis-projects.vercel.app/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="card-link">
+                            Live Project
+                        </a>
+                
+                        <a href="https://github.com/HumairaMahi-03/Project_KriShop.git"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="card-link">
+                            View Code
+                        </a>
+                    </div>
+                </div>
+                
+                
+                </div>
+
                 <div class="card gamedev">
                     <img src="images (1).jpeg" class="card-img" alt="Snake Game" id="snake-game-img">
                     <div class="card-content">
@@ -115,7 +232,7 @@
                     </div>
                 </div>
 
-                <div class="card pythontools">
+                <div class="card gamedev">
                     <img src="Calculator.png" class="card-img" alt="Python Tools" id="calculator-img">
                     <div class="card-content">
                         <span class="card-tag">Python Scripts</span>
@@ -125,15 +242,8 @@
                     </div>
                 </div>
 
-                <div class="card webdev">
-                    <img src="KriShop.png" class="card-img" alt="E-Commerce-KriShop" id="krishop-img">
-                    <div class="card-content">
-                        <span class="card-tag">Frontend / UI</span>
-                        <h3 class="card-title">Krishop</h3>
-                        <p class="card-desc">Online platforms for farmers (Krishop) and a responsive ordering interface.</p>
-                        <a href="https://github.com/HumairaMahi-03/Project_KriShop.git" target="_blank" class="card-link">View Code</a>
-                    </div>
-                </div>
+                
+                
 
                 <div class="card webdev">
                     <img src="RockPaperSc.png" class="card-img" alt="Web Game" id="rock-paper-scissors-img">
@@ -145,7 +255,7 @@
                     </div>
                 </div>
 
-                <div class="card gamedev pythontools">
+                <div class="card gamedev">
                     <img src="TicTacToe.png" class="card-img" alt="Tic Tac Toe" id="tic-tac-toe-img">
                     <div class="card-content">
                         <span class="card-tag">Python CLI</span>
